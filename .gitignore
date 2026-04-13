@@ -1,0 +1,21 @@
+# Python 
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Streamlit
+.streamlit/
+
+# IDEs
+.vscode/
+.idea/
+
+# Documentation
+docs/
+
+# OS
+.DS_Store
+Thumbs.db
